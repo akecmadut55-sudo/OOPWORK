@@ -8,7 +8,7 @@ public class BankingService {
             return;
         }
 
-        double newBalance = account.getBalance() + amount;
+        Integer newBalance = account.getBalance() + amount;
         account.setBalance(newBalance);
         System.out.println("Deposited: $" + amount + " | New balance: $" + account.getBalance());
     }
