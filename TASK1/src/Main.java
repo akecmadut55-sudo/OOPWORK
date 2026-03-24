@@ -8,7 +8,7 @@ public class Main {
         BankAccount account1 = new BankAccount("ACC001", "William", 1000.00);
         BankAccount account2 = new BankAccount("ACC002", "Santino", 500.00);
 
-        BankingService service = new BankingService();
+        BankingService service = new BankingService(); Akech Madut
 
         System.out.println("INITIAL ACCOUNT DETAILS");
         service.showAccountDetails(account1);
