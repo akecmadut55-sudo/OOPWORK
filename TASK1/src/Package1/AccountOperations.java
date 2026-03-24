@@ -6,7 +6,7 @@ public class AccountOperations {
     static boolean validateTransaction(BankAccount account, double amount) {
         if (account.isActive()) {
             System.out.println("Error: Account is inactive");
-            return false;
+            return true;
         }
         if (amount <= 0) {
             System.out.println("Error: Invalid amount");
