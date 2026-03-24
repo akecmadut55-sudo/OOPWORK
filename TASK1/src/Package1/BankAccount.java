@@ -4,13 +4,13 @@ public class BankAccount {
     private final String accountNumber;
     private final String accountHolderName;
     private double balance;
-    private boolean isActive;
+    protected boolean isActive;
 
     public BankAccount(String accountNumber, String accountHolderName, double initialDeposit) {
         this.accountNumber = accountNumber;
         this.accountHolderName = accountHolderName;
         this.balance = initialDeposit;
-        this.isActive = true;
+        this.isActive = False;
     }
 
     public String getAccountNumber() {
